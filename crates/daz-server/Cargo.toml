@@ -1,0 +1,19 @@
+[package]
+name = "daz-server"
+description = "Per-session loopback game server: MIME, range requests, ES modules, WASM, live-reload WebSocket, hot-apply protocol"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+daz-core = { workspace = true }
+axum = { workspace = true }
+tokio = { workspace = true }
+futures = { workspace = true }
+mime_guess = { workspace = true }
+percent-encoding = { workspace = true }
+tracing = { workspace = true }
+
+[dev-dependencies]
+tokio-tungstenite = "0.26"
+reqwest = { workspace = true }
