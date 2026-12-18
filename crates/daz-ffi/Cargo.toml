@@ -1,0 +1,30 @@
+[package]
+name = "daz-ffi"
+description = "JNI bridge between the Rust core and the Android shell (JSON boundary, event callbacks, device tool bridge)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "daz_ffi"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+daz-core = { workspace = true }
+daz-tools = { workspace = true }
+daz-agent = { workspace = true }
+daz-server = { workspace = true }
+tokio = { workspace = true }
+tokio-util = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+tracing-appender = "0.2"
+jni = { workspace = true }
+
+[target.'cfg(target_os = "android")'.dependencies]
+android_logger = "0.14"
+
+[dev-dependencies]
+reqwest = { workspace = true }
