@@ -1,0 +1,28 @@
+# Rust
+/target/
+**/*.rs.bk
+
+# Android / Gradle
+.gradle/
+build/
+app/build/
+local.properties
+*.jks
+*.keystore
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node (dev tooling only)
+node_modules/
+
+# CI artifacts pulled locally
+/dist/
+/screenshots-local/
