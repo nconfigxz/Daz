@@ -1,0 +1,15 @@
+[package]
+name = "daz-tools"
+description = "Host-side file toolkit for the Daz agent: reads, edits, tree, grep, glob, diff, checkpoints, project map"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+daz-core = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+walkdir = { workspace = true }
+globset = { workspace = true }
+similar = { workspace = true }
+regex = { workspace = true }
