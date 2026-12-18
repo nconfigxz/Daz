@@ -1,0 +1,13 @@
+[package]
+name = "daz-core"
+description = "Event-sourced session log, storage, config and context engineering for Daz"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+rusqlite = { workspace = true }
+thiserror = { workspace = true }
+uuid = { workspace = true }

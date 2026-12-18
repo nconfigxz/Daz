@@ -1,0 +1,47 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/daz-core",
+    "crates/daz-tools",
+    "crates/daz-agent",
+    "crates/daz-server",
+    "crates/daz-ffi",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[workspace.dependencies]
+daz-core = { path = "crates/daz-core" }
+daz-tools = { path = "crates/daz-tools" }
+daz-agent = { path = "crates/daz-agent" }
+daz-server = { path = "crates/daz-server" }
+tokio = { version = "1", features = ["full"] }
+tokio-util = "0.7"
+futures = "0.3"
+axum = { version = "0.8", features = ["ws"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rusqlite = { version = "0.34", features = ["bundled"] }
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls", "stream", "gzip", "blocking"] }
+bytes = "1"
+thiserror = "2"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
+walkdir = "2"
+globset = "0.4"
+similar = "2"
+regex = "1"
+uuid = { version = "1", features = ["v4"] }
+rand = "0.8"
+jni = "0.21"
+mime_guess = "2"
+percent-encoding = "2"
+
+[profile.release]
+lto = "fat"
+codegen-units = 1
+strip = "symbols"
+opt-level = 3
