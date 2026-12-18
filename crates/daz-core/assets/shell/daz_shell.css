@@ -1,0 +1,77 @@
+:root {
+  color-scheme: dark;
+  --daz-safe-t: env(safe-area-inset-top, 0px);
+  --daz-safe-r: env(safe-area-inset-right, 0px);
+  --daz-safe-b: env(safe-area-inset-bottom, 0px);
+  --daz-safe-l: env(safe-area-inset-left, 0px);
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #000;
+  color: #e8e8ea;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  overflow: hidden;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+}
+
+#daz-empty {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: calc(16px + var(--daz-safe-t)) calc(16px + var(--daz-safe-r))
+           calc(16px + var(--daz-safe-b)) calc(16px + var(--daz-safe-l));
+  text-align: center;
+}
+
+#daz-empty h1 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: #f5f5f6;
+}
+
+#daz-empty p {
+  margin: 0;
+  font-size: 14px;
+  color: #9a9aa2;
+}
+
+#daz-fullscreen-cover {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  padding: calc(14px + var(--daz-safe-b)) calc(14px + var(--daz-safe-r))
+           calc(14px + var(--daz-safe-t)) calc(14px + var(--daz-safe-l));
+  z-index: 2147483000;
+  pointer-events: none;
+}
+
+#daz-fullscreen-btn {
+  pointer-events: auto;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: rgba(255, 255, 255, 0.85);
+  font: 600 13px system-ui, sans-serif;
+  padding: 10px 18px;
+  border-radius: 999px;
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  cursor: pointer;
+  transition: transform 120ms ease, opacity 120ms ease;
+}
+
+#daz-fullscreen-btn:active {
+  transform: scale(0.97);
+  opacity: 0.85;
+}
