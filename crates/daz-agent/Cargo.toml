@@ -1,0 +1,19 @@
+[package]
+name = "daz-agent"
+description = "Autonomous agent loop, BYOK streaming providers (OpenAI/Anthropic style), tool registry, repair and compaction"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+daz-core = { workspace = true }
+tokio = { workspace = true }
+tokio-util = { workspace = true }
+futures = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+reqwest = { workspace = true }
+bytes = { workspace = true }
+thiserror = { workspace = true }
+rand = { workspace = true }
+tracing = { workspace = true }
