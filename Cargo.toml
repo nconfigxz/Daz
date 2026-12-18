@@ -35,7 +35,7 @@ globset = "0.4"
 similar = "2"
 regex = "1"
 uuid = { version = "1", features = ["v4"] }
-rand = "0.8"
+rand = "0.10"
 jni = "0.21"
 mime_guess = "2"
 percent-encoding = "2"
